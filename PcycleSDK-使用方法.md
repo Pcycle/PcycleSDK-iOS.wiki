@@ -1,6 +1,4 @@
-## PcycleSDK 使用方法
 1. 将 PcycleSDK.framework 拖入工程目录；
-![image](/Users/limingliu/QQ20150205-1.png)
 2. 在使用SDK的文件中添加头文件引用：
 
    ```objective-c
