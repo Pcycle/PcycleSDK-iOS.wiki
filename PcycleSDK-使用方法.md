@@ -1,4 +1,7 @@
 1. 将 PcycleSDK.framework 拖入工程目录；
+
+   ![image](https://github.com/limingliu/code/blob/master/images/Pcycle/framework.png)
+
 2. 在使用SDK的文件中添加头文件引用：
 
    ```objective-c
