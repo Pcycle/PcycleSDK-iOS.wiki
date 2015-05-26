@@ -96,5 +96,5 @@ typedef NS_ENUM(NSInteger, PcycleRollStickAction) {
 ```
 **委托：**请求成功返回固件版本值，否则返回错误信息（error）
 ```objective-c
--(void) pcycleSDK:(PcycleSDK *) pcycleSDK didRequestFirmwareVer:(int) version error:(NSError *) error; error;
+-(void) pcycleSDK:(PcycleSDK *) pcycleSDK didRequestFirmwareVer:(int) version error:(NSError *) error;
 ```
