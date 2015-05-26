@@ -1,6 +1,6 @@
 ##### 1.初始化
 ```objective-c
--(void) initWithDelegate:(id<PcycleSDKDelegate>) delegate;
+-(instancetype) initWithDelegate:(id<PcycleSDKDelegate>) delegate;
 ```
 
 -------------------
