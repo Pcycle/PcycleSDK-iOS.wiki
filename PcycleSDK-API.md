@@ -90,3 +90,11 @@ typedef NS_ENUM(NSInteger, PcycleRollStickAction) {
 -(void) pcycleSDK:(PcycleSDK *) pcycleSDK didRequestStepFreq:(float) cirlesPerMinute error:(NSError *) error;
 ```
 -------------------
+##### 11.请求固件版本
+```objective-c
+-(void) requestFirmwareVer;
+```
+**委托：**请求成功返回固件版本值，否则返回错误信息（error）
+```objective-c
+-(void) pcycleSDK:(PcycleSDK *) pcycleSDK didRequestFirmwareVer:(int) version error:(NSError *) error; error;
+```
