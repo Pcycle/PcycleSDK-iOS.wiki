@@ -10,8 +10,7 @@
 3. 初始化 PcycleSDK：
 
    ```objective-c
-    PcycleSDK *pcycleSDK = [[PcycleSDK alloc] init];
-    [pcycleSDK initWithDelegate:self];
+    PcycleSDK *pcycleSDK = [[PcycleSDK alloc] initWithDelegate:self];
    ```
 4. 使用api接口，例如：
 
