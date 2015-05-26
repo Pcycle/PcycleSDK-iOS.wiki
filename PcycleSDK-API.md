@@ -80,3 +80,13 @@ typedef NS_ENUM(NSInteger, PcycleRollStickAction) {
 ```objective-c
 -(void) pcycleSDK:(PcycleSDK *) pcycleSDK buttonPressed:(NSNumber *) buttonIndex error:(NSError *) error;
 ```
+-------------------
+##### 10.发送获取踏频请求
+```objective-c
+- (void)requestStepFreq;
+```
+**委托：**请求成功返回踏频值（单位 c/m,精确到小数点后1位），否则返回错误信息（error）
+```objective-c
+-(void) pcycleSDK:(PcycleSDK *) pcycleSDK didRequestStepFreq:(float) cirlesPerMinute error:(NSError *) error;
+```
+-------------------
