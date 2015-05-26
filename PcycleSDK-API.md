@@ -42,7 +42,7 @@
 ```
 **委托：**请求成功返回速度值（单位 m/s,精确到小数点后1位），否则返回错误信息（error）
 ```objective-c
--(void) pcycleSDK:(PcycleSDK *) pcycleSDK currentVelocity:(float) metersPerSecond error:(NSError *) error;
+-(void) pcycleSDK:(PcycleSDK *) pcycleSDK didRequestCurrentVelocity:(float) metersPerSecond error:(NSError *) error;
 ```
 -------------------
 ##### 7.设置阻力
