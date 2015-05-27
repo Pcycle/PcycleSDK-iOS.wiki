@@ -2,7 +2,21 @@
 ```objective-c
 -(instancetype) initWithDelegate:(id<PcycleSDKDelegate>) delegate;
 ```
-
+**委托：**委托方法中会返回调用初始化后蓝牙接口状态
+```objective-c
+-(void) pcycleSDK:(PcycleSDK *) pcycleSDK didInit:(CBCentralManagerState) state;
+```
+枚举类型 PcycleRollStickAction 
+```objective-c
+typedef NS_ENUM(NSInteger, CBCentralManagerState) {
+	CBCentralManagerStateUnknown = 0,
+	CBCentralManagerStateResetting,
+	CBCentralManagerStateUnsupported,
+	CBCentralManagerStateUnauthorized,
+	CBCentralManagerStatePoweredOff,
+	CBCentralManagerStatePoweredOn,
+};
+```
 -------------------
 
 ##### 2.扫描
