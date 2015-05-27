@@ -60,7 +60,7 @@ typedef NS_ENUM(NSInteger, CBCentralManagerState) {
 ```
 -------------------
 ##### 7.设置阻力
-允许的取值范围为[0,999.9]，单位牛顿
+允许的取值范围为[0,100]，单位牛顿 （精确到小数点后1位）
 ```objective-c
 -(void) setResistance:(float) newton;
 ```
